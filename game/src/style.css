@@ -1,0 +1,21 @@
+/* Skyward Lanterns — Dawn Patrol: full-window stage, letterboxed canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: #10131f radial-gradient(120% 90% at 50% 0%, #232a44 0%, #10131f 62%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  position: fixed; inset: 0; display: grid; place-items: center;
+}
+#sky {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block; border-radius: 6px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 210, 140, .18);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#vignette {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(90% 80% at 50% 46%, transparent 62%, rgba(5, 8, 18, .38) 100%);
+}
